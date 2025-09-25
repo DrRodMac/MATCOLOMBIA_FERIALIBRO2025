@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego - Quiz</title>
+    <link rel="stylesheet" href="../css/personajes.css">
+</head>
+<body>
+    <h1>Elige un personaje</h1>
+
+    <div id="cronometro" style="font-size:2rem;color:#fff;margin-bottom:20px;">Tiempo restante: <span id="tiempo">10</span>s</div>
+
+    <div class="personajes-contenedor">
+        <button class="btn_izq" id="btn-izq" title="Anterior personaje"></button>
+        <div class="personajes-lista" id="personajes-lista">
+            <img src="../img/oso_ante.png" alt="Oso" class="personaje" id="personaje-1" data-idx="0" style="display:block;">
+            <img src="../img/delfin_rosa.png" alt="Delfín" class="personaje" id="personaje-2" data-idx="1" style="display:none;">
+            <img src="../img/rana_dor.png" alt="Rana" class="personaje" id="personaje-3" data-idx="2" style="display:none;">
+            <img src="../img/capibara.png" alt="Chinguiro" class="personaje" id="personaje-4" data-idx="3" style="display:none;">
+            <img src="../img/ave_condor.png" alt="Condor" class="personaje" id="personaje-5" data-idx="4" style="display:none;">
+            <img src="../img/hipopotamo.png" alt="Hipopotamo" class="personaje" id="personaje-6" data-idx="5" style="display:none;">
+        </div>
+        <button class="btn_der" id="btn-der" title="Siguiente personaje"></button>
+    </div>
+
+    <div>
+        <button class="btn_elegir" id="btn-elegir">Elegir</button>
+    </div>
+
+
+    <script src="../js/cambiar_personaje.js"></script>
+    <script src="../js/elegir_personaje.js"></script>
+
+</body>
+</html>

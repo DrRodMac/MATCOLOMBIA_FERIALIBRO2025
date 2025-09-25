@@ -1,0 +1,130 @@
+body{
+    background-image: url("../img/fondo_colombia.png");
+    background-size: cover;
+    background-attachment: fixed;
+    justify-content: center;
+    text-align: center;
+}
+
+h1{
+    text-align: center; 
+    font-family: Arial Black; 
+    font-weight: bold; 
+    font-size: 80px; 
+    margin: 50px;
+    color: #fff; 
+    text-shadow: 0 1px 0 #ddd, 0 2px 0 #ccc, 0 3px 0 #bbb, 0 4px 0 #aaa, 0 5px 0 #acacac, 0 6px 1px rgba(0,0,0,0.1), 0 0 5px rgba(0,0,0,0.1), 0 1px 3px rgba(0,0,0,0.3), 0 3px 5px rgba(0,0,0,0.2), 0 5px 10px rgba(0,0,0,0.25), 0 10px 10px rgba(0,0,0,0.2), 0 20px 20px rgba(0,0,0,0.15);
+}
+
+
+.boton-madera {
+    background: #f3ff11;
+    color: #4b2e13;
+    border: 4px solid #ffc402;
+    border-radius: 16px;
+    font-size: 2rem;
+    font-family: 'Arial Black', Arial, sans-serif;
+    padding: 20px 60px;
+    box-shadow: 12 16px 32px rgba(0, 0, 0, 0.515);
+    position: relative;
+    letter-spacing: 2px;
+    cursor: pointer;
+    margin: 20px 0;
+    transition: transform 0.1s;
+}
+.boton-madera:active {
+    transform: scale(0.98);
+}
+/* Líneas decorativas estilo madera */
+.boton-madera::before, .boton-madera::after {
+    content: '';
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    height: 2px;
+    background: #ff7105;
+}
+.boton-madera::before {
+    top: 18px;
+}
+.boton-madera::after {
+    bottom: 18px;
+}
+
+/* Popup madera */
+.popup-madera {
+    position: fixed;
+    top: -100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 400px;
+    z-index: 1000;
+    transition: top 0.7s cubic-bezier(.68,-0.55,.27,1.55);
+    pointer-events: none;
+}
+.popup-madera.visible {
+    top: 80px;
+    pointer-events: auto;
+}
+
+/* Cuerdas animadas */
+.cuerda {
+    position: absolute;
+    width: 8px;
+    height: 80px;
+    background: linear-gradient(to bottom, #d2b48c 60%, #8b5c2a 100%);
+    top: -80px;
+    border-radius: 6px;
+    z-index: 2;
+    animation: cuerda-balanceo 1.2s ease;
+}
+.cuerda-izq { left: 60px; }
+.cuerda-der { right: 60px; }
+
+@keyframes cuerda-balanceo {
+    0% { transform: rotate(-20deg); }
+    50% { transform: rotate(10deg); }
+    100% { transform: rotate(0deg); }
+}
+
+/* Contenido madera */
+.popup-madera-contenido {
+    background: #a97c50;
+    border: 6px solid #7a5a36;
+    border-radius: 24px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+    padding: 32px 24px 24px 24px;
+    position: relative;
+    text-align: center;
+    font-family: 'Arial Black', Arial, sans-serif;
+    color: #4b2e13;
+    overflow: hidden;
+}
+.popup-madera-contenido h2 {
+    font-size: 2.2rem;
+    margin-bottom: 24px;
+    letter-spacing: 2px;
+}
+.opcion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 18px 0;
+    font-size: 1.3rem;
+}
+.opcion input[type="range"] {
+    width: 180px;
+    accent-color: #b6ff3a;
+}
+
+/* Botón cerrar */
+.popup-cerrar {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    font-size: 2rem;
+    color: #d32f2f;
+    cursor: pointer;
+    font-weight: bold;
+    z-index: 3;
+}
