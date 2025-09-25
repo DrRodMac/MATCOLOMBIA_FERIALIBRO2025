@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego -  Quiz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <h1>Matematicas en Colombia</h1>
+    
+    <div>
+        <button class="boton-madera" id="btn-iniciar-juego">Iniciar Juego</button>
+    </div>
+
+    <div>
+        <button class="boton-madera" id="btn-opciones">Opciones</button>
+    </div>
+
+    <div>
+        <button class="boton-madera" onclick=location.href='views/creditos.html' target="_self">Creditos</button>
+    </div>
+
+    <!-- Ventana emergente tipo madera -->
+    <div id="popup-opciones" class="popup-madera">
+        <div class="cuerda cuerda-izq"></div>
+        <div class="cuerda cuerda-der"></div>
+        <div class="popup-madera-contenido">
+            <span class="popup-cerrar" id="cerrar-popup">&times;</span>
+            <h2>Opciones</h2>
+            <div class="opcion">
+                <span>🔊 Volumen</span>
+                <input type="range" min="0" max="100" value="50">
+            </div>
+            <div class="opcion">
+                <span>🎵 Música</span>
+                <input type="range" min="0" max="100" value="50">
+            </div>
+            <button class="boton-madera" id="popup-play">Jugar</button>
+        </div>
+        <div class="popup-madera-fondo"></div>
+    </div>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
